@@ -63,3 +63,6 @@ Run `Wikipedia_Data_Collection.ipynb` first, then `Text_Preprocessing.ipynb`. Wi
 **A surprising thing I learned.** Preprocessing can quietly change meaning. The lemmatiser turned "Mars" into "mar", apparently treating the planet's name as a plural. No error appeared, and "mar" ended up among the top words for Space. I also found that two different page titles, "Climate change" and "Global warming", returned the same article.
 
 My main lesson is to inspect the data after every step instead of assuming that code which runs without errors has produced correct results. Next, I would remove the duplicate, add part-of-speech tags to the lemmatiser, protect proper nouns and train a classifier on these features.
+
+## LinkedIn post
+(https://lnkd.in/p/diy4Sces)
